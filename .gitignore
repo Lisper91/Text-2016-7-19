@@ -1,0 +1,60 @@
+﻿# === 操作系统文件 ===
+Thumbs.db
+*.swp
+*.swo
+*~
+.DS_Store
+Desktop.ini
+
+# === 开发工具 ===
+.vscode/
+.idea/
+*.sublime-*
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+.venv/
+venv/
+env/
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === 构建产物 ===
+build/
+dist/
+out/
+target/
+
+# === 日志 ===
+*.log
+
+# === 环境变量 ===
+.env
+.env.local
+.env.*.local
+
+# === 包管理 ===
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# === Codex AI 辅助 ===
+.agents/
+.codex/
